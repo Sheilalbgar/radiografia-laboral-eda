@@ -114,6 +114,20 @@ radiografia-laboral-eda/
 
 Este EDA continúa en **[Radar Laboral](https://github.com/Sheilalbgar/radar-laboral-ml)**, un proyecto de Machine Learning que detecta el riesgo de faltar al trabajo por salud para poder actuar antes.
 
+## In short (English)
+
+**Radiografía Laboral** is an exploratory data analysis of health-related absenteeism in Spain. It combines four official sources (INE, Social Security sick-leave statistics, Ministry of Labour accident statistics and the 2023 Spanish Health Survey microdata): about 187,000 rows cleaned and integrated into a common table by region.
+
+Key findings:
+
+- Sick-leave cases grew **12.8%** between 2023 and 2025 (9.2 million in 2025) and rose in 49 of 52 provinces.
+- **1 in 4** workers missed work for health reasons in the last year.
+- **1.6%** of workers account for **half** of all days of absence (leaves of 150+ days). They share a clear profile: chronic back pain or osteoarthritis together with depression or anxiety (34 days a year on average, versus 4 with neither).
+- The Canary Islands and Galicia have almost **twice** as many workers on leave per 1,000 as Madrid, and industry has the most hours lost and the most relapses.
+- Scenario: reducing by 10% the leave days of repeat cases would save about **€1.2 billion a year**.
+
+Six hypotheses were tested (Pearson, Wilcoxon, Kruskal-Wallis, chi-square, Mann-Whitney), reporting both p-values and effect sizes. Start with [`memoria.ipynb`](memoria.ipynb), the clean version; the full step-by-step work is in [`notebooks/`](notebooks). The analysis continues in **Radar Laboral**, a Machine Learning project.
+
 ---
 
 **Sheila Albarrán García** · [LinkedIn](https://www.linkedin.com/in/sheila-albarr%C3%A1n-garc%C3%ADa-77a861345/) · [GitHub](https://github.com/Sheilalbgar)
